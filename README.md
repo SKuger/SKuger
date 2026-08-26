@@ -32,10 +32,8 @@ assistant is built so it cannot improvise one.
 
 ### Stack
 
-| | |
-|---|---|
-| **Frontend** | Vue · Nuxt · React · TypeScript · Tailwind |
-| **Backend** | Python · FastAPI · MySQL |
-| **Infrastructure** | Docker · AWS · GitHub Actions |
+- **Frontend** — Vue · Nuxt · React · TypeScript · Tailwind
+- **Backend** — Python · FastAPI · MySQL
+- **Infrastructure** — Docker · AWS · GitHub Actions
 
 Most of this work lives in private repositories.
